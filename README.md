@@ -1,17 +1,30 @@
-## Featured: Systems Analysis & Design Case Study
+# Business Analysis, Data Analytics & Intelligence
 
-**[Instructor Consultation Booking System](SystemsAnalysis_CaseStudy_ConsultationBooking/README.md)** is an end-to-end business analysis case study. It covers the business case, feasibility study (TCO, ROI, payback), interviews and questionnaire, requirements engineering (MoSCoW, user stories, use cases, traceability), a GUI prototype, a user manual and a stakeholder presentation. **[▶ Try the clickable prototype](https://alamgircanb.github.io/Business-Analysis-Data-Analytics-Intelligence/SystemsAnalysis_CaseStudy_ConsultationBooking/08_GUI_Prototype/prototype/)**
+Business analysis, data and reporting work by **Md Alamgir Hossain**, PMP, CSM, ITIL.
+
+**[View the full portfolio at pmport.ca](https://pmport.ca/portfolio)** · [About me](https://pmport.ca/about) · [LinkedIn](https://www.linkedin.com/in/alamgircanb)
+
+## Start here
+
+| Project | What it shows | Read more |
+| --- | --- | --- |
+| [Consultation Booking System](SystemsAnalysis_CaseStudy_ConsultationBooking/README.md) | Business case, feasibility, requirements and a [clickable prototype](https://alamgircanb.github.io/Business-Analysis-Data-Analytics-Intelligence/SystemsAnalysis_CaseStudy_ConsultationBooking/08_GUI_Prototype/prototype/) | [Case study](https://pmport.ca/portfolio/consultation-booking-system) |
+| [Retail Sales Data Warehouse & Power BI Dashboard](Final%20Project_SSIS_SQL_PowerBI_Final) | SQL Server star schema, SSIS and a two-page Power BI dashboard | [Case study](https://pmport.ca/portfolio/retail-sales-power-bi-dashboard) |
+| [Business Analysis Template Library](BusinessAnalysis%20Practice%20Lead%20Artifact%20Templates) | 162 editable Excel templates in 10 lifecycle categories | |
+| [S&P 500 Data Engineering Project](DataScienceBasicsProject/S%26P%20500%20Data%20Engineering%20Project) | Python data collection, moving averages and candlestick charts | |
+
+## More work
+
+| Folder | Contents |
+| --- | --- |
+| [MachineLearning&DeepLearning](MachineLearning%26DeepLearning) | Classification and regression notebooks. Newer work is in [Machine-Learning-and-Deep-Learning](https://github.com/hossain8078/Machine-Learning-and-Deep-Learning). |
+| [DataScienceBasicsProject](DataScienceBasicsProject) | API, web scraping, data cleaning and chart notebooks |
+| [SQL_Basics](SQL_Basics) and [MongoDB](MongoDB) | Database labs |
+| [BusinessCase&Plan](BusinessCase%26Plan) | Business plan, proposal and presentation |
 
 ---
 
-This academic group project demonstrates an end-to-end retail sales business intelligence solution. We designed a SQL Server star-schema data warehouse, 
-developed an SSIS process to clean and transform CSV data, and created an interactive two-page Power BI dashboard. 
-The dashboard summarizes approximately $343.51K in sales and 750 units sold, with analysis by product, category, store, province, and date. 
-The project highlights practical skills in data modelling, SQL, ETL, data quality, Power BI, and business reporting.
-
-Portfolio caption: Built an end-to-end retail sales BI solution using SQL Server, SSIS, and Power BI, 
-transforming raw CSV data into a star-schema warehouse and an interactive dashboard for product, store, provincial, and time-based performance analysis.
-Retail Sales Data Warehouse and Power BI Dashboard
+# Retail Sales Data Warehouse and Power BI Dashboard
 
 Project Overview
 
